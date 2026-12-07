@@ -1,0 +1,11 @@
+{
+  "id": "overview",
+  "name": "A320 Überblick",
+  "version": "",
+  "installer": "A320-Overview-Setup.exe",
+  "url": "",
+  "ready": false,
+  "update": "",
+  "updateUrl": "",
+  "updateReady": false
+}

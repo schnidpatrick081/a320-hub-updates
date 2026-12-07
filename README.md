@@ -3,7 +3,8 @@
 Ordner pro Programm:
 
 - `updates/display` — A320 Display
-- `updates/speak` — Fenix Speak
+- `updates/speak` — Fenix Speak (eigener Update-Ordner)
+- `updates/overview` — A320 Überblick (eigener Update-Ordner)
 - `updates/toggle` — Fenix Toggle
 
 In jedem Ordner liegt `latest.json`:
