@@ -4,5 +4,8 @@
   "version": "",
   "installer": "Fenix-Speak-Setup.exe",
   "url": "",
-  "ready": false
+  "ready": false,
+  "update": "",
+  "updateUrl": "",
+  "updateReady": false
 }

@@ -4,5 +4,8 @@
   "version": "0.2.29",
   "installer": "A320-Display-Setup.exe",
   "url": "https://a320-display.info/downloads/A320-Display-Setup.exe",
-  "ready": true
+  "ready": true,
+  "update": "fenix-display-0.2.29.zip",
+  "updateUrl": "https://github.com/schnidpatrick081/fenix-display/releases/download/0.2.29/fenix-display-0.2.29.zip",
+  "updateReady": true
 }
