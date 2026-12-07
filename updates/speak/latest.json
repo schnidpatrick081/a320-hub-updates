@@ -5,7 +5,7 @@
   "installer": "Fenix-Speak-Setup.exe",
   "url": "https://a320-display.info/downloads/Fenix-Speak-Setup.exe",
   "ready": true,
-  "update": "fenix-speak-0.3.2.zip",
-  "updateUrl": "https://a320-display.info/downloads/fenix-speak-0.3.2.zip",
-  "updateReady": true
+  "update": "",
+  "updateUrl": "",
+  "updateReady": false
 }
