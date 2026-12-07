@@ -7,5 +7,6 @@
   "ready": true,
   "update": "a320-hub-1.0.5.zip",
   "updateUrl": "https://a320-display.info/downloads/a320-hub-1.0.5.zip",
-  "updateReady": true
+  "updateReady": true,
+  "note": "Unlocks A320 Überblick after this hub update."
 }
