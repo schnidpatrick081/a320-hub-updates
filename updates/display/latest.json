@@ -1,0 +1,8 @@
+{
+  "id": "display",
+  "name": "A320 Display",
+  "version": "0.2.29",
+  "installer": "A320-Display-Setup.exe",
+  "url": "https://a320-display.info/downloads/A320-Display-Setup.exe",
+  "ready": true
+}
