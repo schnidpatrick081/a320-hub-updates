@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "installer": "A320-Overview-Setup.exe",
   "url": "https://a320-display.info/downloads/A320-Overview-Setup.exe",
-  "ready": true,
+  "ready": false,
   "update": "",
   "updateUrl": "",
   "updateReady": false
