@@ -1,0 +1,11 @@
+{
+  "id": "hub",
+  "name": "A320 Hub",
+  "version": "1.0.0",
+  "installer": "A320-Hub-Setup.exe",
+  "url": "",
+  "ready": false,
+  "update": "a320-hub-1.0.0.zip",
+  "updateUrl": "",
+  "updateReady": false
+}
