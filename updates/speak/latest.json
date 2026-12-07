@@ -1,11 +1,11 @@
 {
   "id": "speak",
   "name": "Fenix Speak",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "installer": "Fenix-Speak-Setup.exe",
   "url": "https://a320-display.info/downloads/Fenix-Speak-Setup.exe",
   "ready": true,
-  "update": "",
-  "updateUrl": "",
-  "updateReady": false
+  "update": "fenix-speak-0.3.2.zip",
+  "updateUrl": "https://a320-display.info/downloads/fenix-speak-0.3.2.zip",
+  "updateReady": true
 }
