@@ -3,8 +3,8 @@
   "name": "A320 Hub",
   "version": "1.0.0",
   "installer": "A320-Hub-Setup.exe",
-  "url": "",
-  "ready": false,
+  "url": "https://a320-display.info/downloads/A320-Hub-Setup.exe",
+  "ready": true,
   "update": "a320-hub-1.0.0.zip",
   "updateUrl": "",
   "updateReady": false
