@@ -1,12 +1,12 @@
 {
   "id": "hub",
   "name": "A320 Hub",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "installer": "A320-Hub-Setup.exe",
   "url": "https://a320-display.info/downloads/A320-Hub-Setup.exe",
   "ready": true,
-  "update": "a320-hub-1.0.6.zip",
-  "updateUrl": "https://a320-display.info/downloads/a320-hub-1.0.6.zip",
+  "update": "a320-hub-1.0.7.zip",
+  "updateUrl": "https://a320-display.info/downloads/a320-hub-1.0.7.zip",
   "updateReady": true,
-  "note": "Real exe replace. Hub card at bottom. Unlocks Überblick."
+  "note": "Unlocks A320 Überblick after this hub update. Less flicker."
 }
