@@ -1,11 +1,11 @@
 {
   "id": "overview",
   "name": "A320 Überblick",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "installer": "A320-Overview-Setup.exe",
   "url": "https://a320-display.info/downloads/A320-Overview-Setup.exe",
-  "ready": false,
-  "update": "",
-  "updateUrl": "",
-  "updateReady": false
+  "ready": true,
+  "update": "a320-overview-1.0.1.zip",
+  "updateUrl": "https://a320-display.info/downloads/a320-overview-1.0.1.zip",
+  "updateReady": true
 }
