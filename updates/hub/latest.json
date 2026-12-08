@@ -1,12 +1,12 @@
 {
   "id": "hub",
   "name": "A320 Hub",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "installer": "A320-Hub-Setup.exe",
   "url": "https://a320-display.info/downloads/A320-Hub-Setup.exe",
   "ready": true,
-  "update": "a320-hub-1.0.9.zip",
-  "updateUrl": "https://a320-display.info/downloads/a320-hub-1.0.9.zip",
+  "update": "a320-hub-1.0.10.zip",
+  "updateUrl": "https://a320-display.info/downloads/a320-hub-1.0.10.zip",
   "updateReady": true,
-  "note": "Product updates stop/apply/reopen Main like Hub self-update. Überblick unlocked."
+  "note": "Fenix Toggle removed from Hub."
 }
