@@ -1,13 +1,12 @@
 {
-    "url":  "https://a320-display.info/downloads/A320-Display-Setup.exe",
-    "ready":  true,
-    "id":  "display",
-    "update":  "fenix-display-0.2.32.zip",
-    "version":  "0.2.32",
-    "updateReady":  true,
-    "name":  "A320 Display",
-    "updateUrl":  "https://a320-display.info/downloads/fenix-display-0.2.32.zip",
-    "installer":  "A320-Display-Setup.exe",
-    "note":  "Hub-Update 0.2.32: Version sichtbar; Power S_=2 + TR; nicht als Admin."
+  "id": "display",
+  "name": "A320 Display",
+  "version": "0.2.33",
+  "installer": "A320-Display-Setup.exe",
+  "url": "https://a320-display.info/downloads/A320-Display-Setup.exe",
+  "ready": true,
+  "update": "fenix-display-0.2.33.zip",
+  "updateUrl": "https://a320-display.info/downloads/fenix-display-0.2.33.zip",
+  "updateReady": true,
+  "note": "EXT off / Fenix closed blanks glass; PFD flicker harden."
 }
-
