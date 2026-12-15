@@ -1,12 +1,12 @@
 {
   "id": "display",
   "name": "A320 Display",
-  "version": "0.2.33",
+  "version": "0.2.34",
   "installer": "A320-Display-Setup.exe",
   "url": "https://a320-display.info/downloads/A320-Display-Setup.exe",
   "ready": true,
-  "update": "fenix-display-0.2.33.zip",
-  "updateUrl": "https://a320-display.info/downloads/fenix-display-0.2.33.zip",
+  "update": "fenix-display-0.2.34.zip",
+  "updateUrl": "https://a320-display.info/downloads/fenix-display-0.2.34.zip",
   "updateReady": true,
-  "note": "EXT off / Fenix closed blanks glass; PFD flicker harden."
+  "note": "ColdAndDark blanks glass; Main i18n gaps fixed."
 }
