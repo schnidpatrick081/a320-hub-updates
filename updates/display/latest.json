@@ -1,11 +1,12 @@
 {
   "id": "display",
   "name": "A320 Display",
-  "version": "0.2.30",
+  "version": "0.2.31",
   "installer": "A320-Display-Setup.exe",
   "url": "https://a320-display.info/downloads/A320-Display-Setup.exe",
   "ready": true,
-  "update": "fenix-display-0.2.30.zip",
-  "updateUrl": "https://a320-display.info/downloads/fenix-display-0.2.30.zip",
-  "updateReady": true
+  "update": "fenix-display-0.2.31.zip",
+  "updateUrl": "https://a320-display.info/downloads/fenix-display-0.2.31.zip",
+  "updateReady": true,
+  "note": "EXT power S_=2 + TR reconcile; VRAAS banner crash harden. Do not run as Admin."
 }
