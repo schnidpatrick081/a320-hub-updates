@@ -1,12 +1,12 @@
 {
   "id": "hub",
   "name": "A320 Hub",
-  "version": "1.0.13",
+  "version": "1.0.14",
   "installer": "A320-Hub-Setup.exe",
   "url": "https://a320-display.info/downloads/A320-Hub-Setup.exe",
   "ready": true,
-  "update": "a320-hub-1.0.13.zip",
-  "updateUrl": "https://a320-display.info/downloads/a320-hub-1.0.13.zip",
+  "update": "a320-hub-1.0.14.zip",
+  "updateUrl": "https://a320-display.info/downloads/a320-hub-1.0.14.zip",
   "updateReady": true,
-  "note": "Update and Repair are separate buttons."
+  "note": "Fast startup: Hauptfenster first, feeds in background."
 }
