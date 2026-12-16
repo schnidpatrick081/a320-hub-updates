@@ -1,12 +1,12 @@
 {
   "id": "hub",
   "name": "A320 Hub",
-  "version": "1.0.16",
+  "version": "1.0.17",
   "installer": "A320-Hub-Setup.exe",
   "url": "https://a320-display.info/downloads/A320-Hub-Setup.exe",
   "ready": true,
-  "update": "a320-hub-1.0.16.zip",
-  "updateUrl": "https://a320-display.info/downloads/a320-hub-1.0.16.zip",
+  "update": "a320-hub-1.0.17.zip",
+  "updateUrl": "https://a320-display.info/downloads/a320-hub-1.0.17.zip",
   "updateReady": true,
-  "note": "Update popout shows live MB progress; no stuck Bitte warten."
+  "note": "Update popout shows big percent number."
 }
