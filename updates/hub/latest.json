@@ -1,12 +1,12 @@
 {
   "id": "hub",
   "name": "A320 Hub",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "installer": "A320-Hub-Setup.exe",
   "url": "https://a320-display.info/downloads/A320-Hub-Setup.exe",
   "ready": true,
-  "update": "a320-hub-1.0.14.zip",
-  "updateUrl": "https://a320-display.info/downloads/a320-hub-1.0.14.zip",
+  "update": "a320-hub-1.0.15.zip",
+  "updateUrl": "https://a320-display.info/downloads/a320-hub-1.0.15.zip",
   "updateReady": true,
-  "note": "Fast startup: Hauptfenster first, feeds in background."
+  "note": "Display update applies full tools sync + exe; fast Hub start."
 }

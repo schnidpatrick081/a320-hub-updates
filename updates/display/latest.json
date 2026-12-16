@@ -1,12 +1,12 @@
 {
   "id": "display",
   "name": "A320 Display",
-  "version": "0.2.35",
+  "version": "0.2.36",
   "installer": "A320-Display-Setup.exe",
   "url": "https://a320-display.info/downloads/A320-Display-Setup.exe",
   "ready": true,
-  "update": "fenix-display-0.2.35.zip",
-  "updateUrl": "https://a320-display.info/downloads/fenix-display-0.2.35.zip",
+  "update": "fenix-display-0.2.36.zip",
+  "updateUrl": "https://a320-display.info/downloads/fenix-display-0.2.36.zip",
   "updateReady": true,
-  "note": "Always run from installed package; kill stale Desktop server."
+  "note": "Full package zip (all panels); Repair syncs tools; no baked-in exe fallback."
 }
