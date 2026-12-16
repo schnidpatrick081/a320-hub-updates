@@ -1,12 +1,12 @@
 {
   "id": "display",
   "name": "A320 Display",
-  "version": "0.2.37",
+  "version": "0.2.38",
   "installer": "A320-Display-Setup.exe",
   "url": "https://a320-display.info/downloads/A320-Display-Setup.exe",
   "ready": true,
-  "update": "fenix-display-0.2.37.zip",
-  "updateUrl": "https://a320-display.info/downloads/fenix-display-0.2.37.zip",
+  "update": "fenix-display-0.2.38.zip",
+  "updateUrl": "https://a320-display.info/downloads/fenix-display-0.2.38.zip",
   "updateReady": true,
-  "note": "Sim PC always auto-starts server; clearer missing-file handling."
+  "note": "Frozen exe includes sqlite3 so preview_server loads."
 }
