@@ -1,12 +1,12 @@
 {
   "id": "hub",
   "name": "A320 Hub",
-  "version": "1.0.17",
+  "version": "1.0.18",
   "installer": "A320-Hub-Setup.exe",
   "url": "https://a320-display.info/downloads/A320-Hub-Setup.exe",
   "ready": true,
-  "update": "a320-hub-1.0.17.zip",
-  "updateUrl": "https://a320-display.info/downloads/a320-hub-1.0.17.zip",
+  "update": "a320-hub-1.0.18.zip",
+  "updateUrl": "https://a320-display.info/downloads/a320-hub-1.0.18.zip",
   "updateReady": true,
-  "note": "Update popout shows big percent number."
+  "note": "Fix Display update hang: no evaluate_js deadlock; hard-stop Display before apply."
 }
