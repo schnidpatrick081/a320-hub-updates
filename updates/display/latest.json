@@ -1,12 +1,12 @@
 {
   "id": "display",
   "name": "A320 Display",
-  "version": "0.2.38",
+  "version": "0.2.39",
   "installer": "A320-Display-Setup.exe",
   "url": "https://a320-display.info/downloads/A320-Display-Setup.exe",
   "ready": true,
-  "update": "fenix-display-0.2.38.zip",
-  "updateUrl": "https://a320-display.info/downloads/fenix-display-0.2.38.zip",
+  "update": "fenix-display-0.2.39.zip",
+  "updateUrl": "https://a320-display.info/downloads/fenix-display-0.2.39.zip",
   "updateReady": true,
-  "note": "Frozen exe includes sqlite3 so preview_server loads."
+  "note": "0.2.39: neues Main-Layout (Sidebar), Fenster 1040x720; Port-8765-Zombie → Fallback 8766; HTTP-Server startet nach Absturz neu."
 }
