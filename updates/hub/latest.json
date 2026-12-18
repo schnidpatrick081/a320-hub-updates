@@ -1,12 +1,12 @@
 {
   "id": "hub",
   "name": "A320 Hub",
-  "version": "1.0.19",
+  "version": "1.0.20",
   "installer": "A320-Hub-Setup.exe",
   "url": "https://a320-display.info/downloads/A320-Hub-Setup.exe",
   "ready": true,
-  "update": "a320-hub-1.0.19.zip",
-  "updateUrl": "https://a320-display.info/downloads/a320-hub-1.0.19.zip",
+  "update": "a320-hub-1.0.20.zip",
+  "updateUrl": "https://a320-display.info/downloads/a320-hub-1.0.20.zip",
   "updateReady": true,
-  "note": "Display updates: reject incomplete zips; full package replace only."
+  "note": "Full Hub package: installer + update zip. Display updates require complete package."
 }
